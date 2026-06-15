@@ -1,9 +1,9 @@
 class CastDoctor < Formula
   desc "Read-only health check for any Claude Code install"
   homepage "https://github.com/ek33450505/cast-doctor"
-  url "https://github.com/ek33450505/cast-doctor/archive/refs/tags/v0.1.1.tar.gz"
-  version "0.1.1"
-  sha256 "fdf98430de131d53f8ea2a1db0fa32de6f188f9bcb51c06f3f2d0ce689c1710d"
+  url "https://github.com/ek33450505/cast-doctor/archive/refs/tags/v0.1.2.tar.gz"
+  version "0.1.2"
+  sha256 "34f2679f68c4baeb4729cc8a4b3223a8f4df0124ff51d7055a16f7235ed3fca8"
   license "MIT"
 
   def install
